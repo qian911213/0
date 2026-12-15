@@ -1,23 +1,20 @@
 歌名：一念沉淪
-歌手：蠱
-小字：
-測試一下
-123
-456
-789
+小字：蠱
 照片：https://i.ibb.co/LDLfmzyH/image.png
 音樂：https://209147.github.io/music/Black%20Ice.mp3
-歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/%E4%B8%80%E5%BF%B5%E6%B2%89%E6%B7%AA
+歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/%E4%B8%80%E5%BF%B5%E6%B2%89%E6%B7%AA.txt
 ---
 
-歌名：BLACK ICE
-歌手：JAREK
-小字：
-測試一下
-123
-456
-789
-照片：https://i.meee.com.tw/DrNgZPx.webp
-音樂：https://209147.github.io/music/Black%20Ice.mp3
-歌詞：https://209147.github.io/music/Black%20Ice.lrc
+歌名：偏偏惹上你
+小字：偏偏惹到風流債
+照片：https://i.ibb.co/ynC50zvX/image.png
+音樂：
+歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/%E5%81%8F%E5%81%8F%E6%83%B9%E4%B8%8A%E4%BD%A0.txt
+---
+
+歌名：宇宙最難解的謎
+小字：在宇宙爆炸前
+照片：https://i.ibb.co/Qjc3BCZ9/image.png
+音樂：
+歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/%E5%AE%87%E5%AE%99%E6%9C%80%E9%9B%A3%E8%A7%A3%E7%9A%84%E8%AC%8E.txt
 ---
