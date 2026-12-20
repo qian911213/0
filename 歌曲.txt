@@ -44,12 +44,12 @@
 歌手：
 小字：一分之一
 照片：https://i.ibb.co/cKLm6xy4/11.png
-音樂：
+音樂：https://qian911213.github.io/0/music/BXGCGNT.mp3
 歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/BXGCGNT.txt
 ---
 歌名：藏不住喜歡
 歌手：
 小字：一分之一
 照片：https://i.ibb.co/gFJXxQVk/10.png
-音樂：
+音樂：https://qian911213.github.io/0/
 歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/CBZXH.txt
