@@ -51,5 +51,5 @@
 歌手：
 小字：一分之一
 照片：https://i.ibb.co/gFJXxQVk/10.png
-音樂：https://qian911213.github.io/0/
+音樂：https://qian911213.github.io/0/music/CBZXH.mp3
 歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/CBZXH.txt
