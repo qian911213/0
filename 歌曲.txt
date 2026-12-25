@@ -22,14 +22,14 @@
 歌名：以吻封罪
 歌手：
 小字：以吻封罪
-照片：
+照片：https://i.ibb.co/4nnG6dSS/12.png
 音樂：https://qian911213.github.io/0/music/YWFZ.mp3
 歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/YWFZ.txt
 ---
 歌名：玫瑰入夢
 歌手：
 小字：以吻封罪
-照片：
+照片：https://i.ibb.co/PG4nZtHT/13.png
 音樂：https://qian911213.github.io/0/music/MGRM.mp3
 歌詞：https://raw.githubusercontent.com/qian911213/0/refs/heads/main/MGRM.txt
 ---
