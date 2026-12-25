@@ -3,17 +3,21 @@
 
 名字：霍謹行
 人素：繭
+定位：男主角
 圖片：https://bassadv.com/db/pic/char/62937721.gif
 ---
 名字：姜韻
 人素：小小璨
+定位：女主角
 圖片：https://bassadv.com/db/pic/char2/83164687.gif
 ---
 名字：小阿行
 人素：小小繭
+定位：男主角
 圖片：https://bassadv.com/db/pic/char2/67240166.gif
 ---
 名字：小阿韻
 人素：小小璨
+定位：女主角
 圖片：https://bassadv.com/db/pic/char2/72919081.gif
 ---
